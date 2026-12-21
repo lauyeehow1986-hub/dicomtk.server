@@ -10,10 +10,12 @@
 #'
 #' @return An S3 `"dicom_server_context"` object.
 #' @examples
+#' \donttest{
 #' tmp <- tempfile("srv_ctx_")
 #' ctx <- server_create_context(work_dir = tmp, jwt_secret = "demo-secret")
 #' server_handle_request(ctx, "GET", "/health")
 #' unlink(tmp, recursive = TRUE)
+#' }
 #' @export
 server_create_context <- function(work_dir = tempfile("dicomtk_srv_"),
                                   jwt_secret = "change-me-in-production",

@@ -1,5 +1,5 @@
 Package: dicomtk.server
-Title: Multi-User Server, Honest Broker Custody, and Event Routing for 'DICOM'
+Title: Multi-User Server and Honest Broker Custody for 'DICOM'
 Version: 1.0.0
 Authors@R: c(
     person("Yee How", "Lau", email = "lauyeehow1986@gmail.com",
@@ -14,7 +14,7 @@ Description: Multi-user research server and honest-broker custody satellite
     learning, event-driven routing, and 'plumber' REST and 'shiny' clinician
     portal interfaces.
 License: GPL (>= 2)
-URL: https://lauyeehow1986-hub.github.io/dicomtk.server,
+URL: https://lauyeehow1986-hub.github.io/dicomtk.server/,
     https://github.com/lauyeehow1986-hub/dicomtk.server
 BugReports: https://github.com/lauyeehow1986-hub/dicomtk.server/issues
 Depends:

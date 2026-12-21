@@ -26,8 +26,10 @@ honest-broker custody enclave, job queue, QA review queue, and active
 learning pool into a single server context.
 }
 \examples{
+\donttest{
 tmp <- tempfile("srv_ctx_")
 ctx <- server_create_context(work_dir = tmp, jwt_secret = "demo-secret")
 server_handle_request(ctx, "GET", "/health")
 unlink(tmp, recursive = TRUE)
+}
 }
