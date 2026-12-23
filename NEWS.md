@@ -1,5 +1,6 @@
 # dicomtk.server 1.0.0
 
+* Requires `dicomtk` >= 0.7.0, whose PS3.15 profile covers every attribute of Table E.1-1, so de-identification removes or replaces more attributes than with earlier versions.
 * SMART on FHIR v2 EHR-launch (`smart_discover_config()`, `smart_pkce_challenge()`, `smart_build_auth_url()`, `smart_exchange_token()`, `smart_pull_patient_context()`) with RFC 7636 S256 PKCE, CSRF state validation, and honest-broker enclave pseudonymisation.
 * IHE AIW-I UPS-RS workitem state machine (`ihe_aiw_workitem()`, `ihe_aiw_transition()`) and IHE AIR conformance bundle (`ihe_air_bundle()`).
 * Dual-gated SaMD clinical write-back (`clinical_writeback_enabled()`, `clinical_writeback_execute()`) requiring explicit server opt-in, `"clinical_writeback"` RBAC permission, and audit trail logging.
